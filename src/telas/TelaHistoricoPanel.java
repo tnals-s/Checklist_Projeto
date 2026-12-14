@@ -11,12 +11,11 @@ public class TelaHistoricoPanel extends TelaBaseMenu {
     public TelaHistoricoPanel(Consumer<String> aoNavegar) {
         super("/image/Principal.png", aoNavegar);
 
-        // esse título é apenas de teste, pode ser removido
-        JLabel titulo = new JLabel("Histórico", SwingConstants.CENTER);
-        titulo.setFont(new Font("Arial", Font.BOLD, 24));
-        titulo.setForeground(new Color(82, 107, 84));
-        titulo.setBorder(BorderFactory.createEmptyBorder(30, 0, 0, 0));
+        JLabel tituloHist = new JLabel("HISTÓRICO", SwingConstants.CENTER);
+        tituloHist.setFont(new Font("Arial", Font.BOLD, 24));
+        tituloHist.setForeground(new Color(82, 107, 84));
+        tituloHist.setBorder(BorderFactory.createEmptyBorder(50, 0, 0, 0));
 
-        areaConteudo.add(titulo, BorderLayout.NORTH);
+        areaConteudo.add(tituloHist, BorderLayout.NORTH);
     }
 }
