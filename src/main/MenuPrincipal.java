@@ -38,7 +38,7 @@ public class MenuPrincipal extends JFrame {
 
         TelaOrdenacaoPanel telaOrdenacao = new TelaOrdenacaoPanel(navegarPara, tarefas);
         TelaFocoPanel telaFoco = new TelaFocoPanel(navegarPara, tarefas, fila, concluidas);
-       // TelaHistoricoPanel telaHistorico = new TelaHistoricoPanel(navegarPara, tarefas, fila, concluidas);
+        TelaHistoricoPanel telaHistorico = new TelaHistoricoPanel(navegarPara, tarefas, fila, concluidas);
         TelaCadastroPanel telaCadastro = new TelaCadastroPanel(navegarPara, novaTarefa -> {
             tarefas.adicionar(novaTarefa);
             fila.enfileirar(novaTarefa);
@@ -48,12 +48,12 @@ public class MenuPrincipal extends JFrame {
         aoMostrar(telaOrdenacao, telaOrdenacao::atualizarLista);
         aoMostrar(telaCadastro, telaCadastro::atualizarLista);
         aoMostrar(telaFoco, telaFoco::atualizarFoco);
-       // aoMostrar(telaHistorico, telaHistorico::atualizarHistorico);
+        aoMostrar(telaHistorico, telaHistorico::atualizarHistorico);
 
         painelPrincipal.add(telaOrdenacao, "Ordenacao");
         painelPrincipal.add(telaCadastro, "Cadastro");
         painelPrincipal.add(telaFoco, "Foco");
-        //painelPrincipal.add(telaHistorico, "Historico");
+        painelPrincipal.add(telaHistorico, "Historico");
 
         // adiciona o painel principal na janela
         add(painelPrincipal);
